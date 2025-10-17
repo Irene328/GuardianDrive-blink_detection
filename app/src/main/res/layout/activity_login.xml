@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:backgroundTint="#47434C"
+    tools:context=".LoginActivity">
+
+    <TextView
+        android:id="@+id/textTitle"
+        android:layout_width="297dp"
+        android:layout_height="82dp"
+        android:layout_marginTop="48dp"
+        android:text="GuardianDrive"
+        android:textSize="46sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toTopOf="@id/edtEmail"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.723" />
+
+    <EditText
+        android:id="@+id/edtEmail"
+        style="@style/Widget.AppCompat.AutoCompleteTextView"
+        android:layout_width="231dp"
+        android:layout_height="69dp"
+        android:layout_marginBottom="12dp"
+        android:ems="10"
+        android:hint="輸入Email"
+        android:inputType="textEmailAddress"
+        app:layout_constraintBottom_toTopOf="@+id/edtPassword1"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.502"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <EditText
+        android:id="@+id/edtPassword1"
+        android:layout_width="234dp"
+        android:layout_height="68dp"
+        android:layout_marginBottom="24dp"
+        android:ems="10"
+        android:hint="輸入密碼"
+        android:inputType="textPassword"
+        app:layout_constraintBottom_toTopOf="@+id/chkRember"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <CheckBox
+        android:id="@+id/chkRember"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="40dp"
+        android:text="保持登入"
+        app:layout_constraintBottom_toTopOf="@+id/btnTestConnection"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.498"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <Button
+        android:id="@+id/btnTestConnection"
+        android:layout_width="107dp"
+        android:layout_height="54dp"
+        android:layout_marginBottom="32dp"
+        android:backgroundTint="#48444D"
+        android:text="登入"
+        app:layout_constraintBottom_toTopOf="@+id/btnGoogleLogin"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <TextView
+        android:id="@+id/txtOr"
+        android:layout_width="31dp"
+        android:layout_height="29dp"
+        android:layout_marginBottom="12dp"
+        android:text="Or"
+        app:layout_constraintBottom_toTopOf="@+id/btnRegister"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <Button
+        android:id="@+id/btnRegister"
+        android:layout_width="124dp"
+        android:layout_height="63dp"
+        android:layout_marginBottom="108dp"
+        android:backgroundTint="#46424B"
+        android:text="註冊"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.498"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <ImageButton
+        android:id="@+id/btnGoogleLogin"
+        android:layout_width="209dp"
+        android:layout_height="67dp"
+        android:layout_marginBottom="8dp"
+        android:contentDescription="使用 Google 登入"
+        android:src="@drawable/common_google_signin_btn_text_light_normal"
+        app:layout_constraintBottom_toTopOf="@+id/txtOr"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.564"
+        app:layout_constraintStart_toStartOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

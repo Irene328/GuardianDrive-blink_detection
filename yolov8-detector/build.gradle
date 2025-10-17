@@ -1,0 +1,40 @@
+apply plugin: 'com.android.library'
+
+android {
+    namespace 'com.tencent.yolov8ncnn' // 新增：添加命名空间
+    compileSdkVersion 34 // 升级为 34
+
+    defaultConfig {
+        minSdkVersion 24
+        targetSdkVersion 34 // 添加 targetSdkVersion
+        
+        // Library 版本資訊
+        versionCode 1
+        versionName "1.0"
+        
+        ndk {
+            abiFilters 'armeabi-v7a', 'arm64-v8a', 'x86', 'x86_64'
+        }
+    }
+
+    externalNativeBuild {
+        cmake {
+            version "3.10.2" // 可考虑更新 CMake 版本，如 "3.22.1"
+            path file('src/main/jni/CMakeLists.txt')
+        }
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+    }
+}
+
+dependencies {
+    implementation "org.jetbrains.kotlin:kotlin-stdlib:1.9.22"
+    implementation 'androidx.core:core-ktx:1.10.1'
+    implementation 'androidx.appcompat:appcompat:1.6.1'
+    implementation 'com.google.android.material:material:1.9.0'
+}

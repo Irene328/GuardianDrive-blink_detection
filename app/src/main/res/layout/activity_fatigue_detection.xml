@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#000000"
+    tools:context=".FatigueDetectionActivity">
+
+    <!-- 相機畫面 - 會自動顯示檢測結果（方框、標籤、眨眼次數、FPS等） -->
+    <SurfaceView
+        android:id="@+id/cameraView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <!-- 頂部狀態欄 -->
+    <LinearLayout
+        android:id="@+id/topBar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentTop="true"
+        android:background="#80000000"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:id="@+id/statusText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="初始化中..."
+            android:textAlignment="center"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="畫面上會顯示：眼睛/嘴巴檢測框、眨眼次數、FPS"
+            android:textAlignment="center"
+            android:textColor="#AAAAAA"
+            android:textSize="12sp" />
+    </LinearLayout>
+
+    <!-- 警告訊息 -->
+    <TextView
+        android:id="@+id/warningText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/topBar"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="20dp"
+        android:layout_marginEnd="16dp"
+        android:background="#80FF0000"
+        android:elevation="8dp"
+        android:padding="20dp"
+        android:text="⚠️ 疲勞警告！"
+        android:textAlignment="center"
+        android:textColor="#FFFFFF"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:visibility="gone" />
+
+    <!-- 底部控制欄 -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:background="#80000000"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- 信心度閾值調整 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="8dp">
+            
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="信心度："
+                android:textColor="#FFFFFF"
+                android:textSize="14sp" />
+            
+            <TextView
+                android:id="@+id/probTextView"
+                android:layout_width="50dp"
+                android:layout_height="wrap_content"
+                android:text="0.45"
+                android:textColor="#FFFF00"
+                android:textSize="14sp"
+                android:textStyle="bold" />
+            
+            <SeekBar
+                android:id="@+id/probSeekbar"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:max="100"
+                android:progress="45"
+                android:progressTint="#FFFF00"
+                android:thumbTint="#FFFF00" />
+        </LinearLayout>
+
+        <!-- IoU 閾值調整 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="12dp">
+            
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="IoU："
+                android:textColor="#FFFFFF"
+                android:textSize="14sp" />
+            
+            <TextView
+                android:id="@+id/iouTextView"
+                android:layout_width="50dp"
+                android:layout_height="wrap_content"
+                android:text="0.45"
+                android:textColor="#00FF00"
+                android:textSize="14sp"
+                android:textStyle="bold" />
+            
+            <SeekBar
+                android:id="@+id/iouSeekbar"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:max="100"
+                android:progress="45"
+                android:progressTint="#00FF00"
+                android:thumbTint="#00FF00" />
+        </LinearLayout>
+
+        <!-- 返回按鈕 -->
+        <Button
+            android:id="@+id/btnBack"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:backgroundTint="#FF5722"
+            android:paddingStart="32dp"
+            android:paddingEnd="32dp"
+            android:text="返回主畫面"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp" />
+
+        <!-- 提示信息 -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="疲勞檢測中 • 即時調整檢測靈敏度"
+            android:textAlignment="center"
+            android:textColor="#AAAAAA"
+            android:textSize="12sp" />
+    </LinearLayout>
+
+</RelativeLayout>
+

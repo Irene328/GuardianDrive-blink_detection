@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:backgroundTint="#D6D8DC"
+    android:saveEnabled="false"
+    tools:context=".MainActivity">
+
+    <!-- 側邊選單 -->
+    <LinearLayout
+        android:id="@+id/linearLayout"
+        android:layout_width="85dp"
+        android:layout_height="0dp"
+        android:orientation="vertical"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent">
+
+        <ImageButton
+            android:id="@+id/imageButton32"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@android:color/transparent"
+            android:contentDescription="功能按鈕8"
+            app:srcCompat="@drawable/_2025_07_20_3_17_30" />
+
+        <ImageButton
+            android:id="@+id/imageButton33"
+            android:layout_width="match_parent"
+            android:layout_height="94dp"
+            android:background="@android:color/transparent"
+            android:contentDescription="功能按鈕9"
+            app:srcCompat="@drawable/_2025_07_20_3_17_36" />
+
+        <ImageButton
+            android:id="@+id/imageButton34"
+            android:layout_width="match_parent"
+            android:layout_height="98dp"
+            android:background="@android:color/transparent"
+            android:contentDescription="功能按鈕10"
+            app:srcCompat="@drawable/_2025_07_20_3_17_41" />
+
+        <ImageButton
+            android:id="@+id/imageButton35"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@android:color/transparent"
+            android:contentDescription="功能按鈕11"
+            app:srcCompat="@drawable/_2025_07_20_3_17_45" />
+
+    </LinearLayout>
+
+    <!-- App 標題 -->
+
+    <!-- 建議行動 標題 -->
+
+    <TextView
+        android:id="@+id/GuardianDrive"
+        android:layout_width="222dp"
+        android:layout_height="46dp"
+        android:layout_marginTop="24dp"
+        android:text="GuardianDrive"
+        android:textAllCaps="false"
+        android:textSize="34sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.497"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <!-- 改變路線 按鈕 -->
+
+    <!-- 忽略警告 按鈕 -->
+
+    <TextView
+        android:id="@+id/textViewSuggest"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="288dp"
+        android:text="建議行動"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.498"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/GuardianDrive" />
+
+    <Button
+        android:id="@+id/chgroad"
+        android:layout_width="120dp"
+        android:layout_height="33dp"
+        android:layout_marginTop="252dp"
+        android:backgroundTint="#48444D"
+        android:text="改變路線"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toStartOf="@+id/buttonIgnore"
+        app:layout_constraintHorizontal_chainStyle="packed"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/textViewSuggest"
+        app:layout_constraintVertical_bias="0.0" />
+
+    <Button
+        android:id="@+id/buttonIgnore"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="260dp"
+        android:backgroundTint="#48444D"
+        android:text="忽略警告"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@id/chgroad"
+        app:layout_constraintTop_toBottomOf="@id/textViewSuggest"
+        app:layout_constraintVertical_bias="0.0" />
+
+    <ImageButton
+        android:id="@+id/imageButton31"
+        android:layout_width="match_parent"
+        android:layout_height="61dp"
+        android:contentDescription="功能按鈕7"
+        app:srcCompat="@android:drawable/arrow_down_float"
+        tools:layout_editor_absoluteX="-16dp"
+        tools:layout_editor_absoluteY="788dp" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

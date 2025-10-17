@@ -1,0 +1,152 @@
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:backgroundTint="#F3EDF5"
+    android:saveEnabled="false"
+    tools:context=".MainActivity">
+
+    <!-- 側邊選單 -->
+    <LinearLayout
+        android:id="@+id/linearLayout"
+        android:layout_width="85dp"
+        android:layout_height="0dp"
+        android:orientation="vertical"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent">
+
+        <ImageButton
+            android:id="@+id/imageButton11"
+            android:layout_width="match_parent"
+            android:layout_height="61dp"
+            android:contentDescription="向下箭頭"
+            app:srcCompat="@android:drawable/arrow_down_float" />
+
+        <ImageButton
+            android:id="@+id/setting"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@android:color/transparent"
+            android:contentDescription="功能圖示 1"
+            app:srcCompat="@drawable/_2025_07_20_3_17_30" />
+
+        <ImageButton
+            android:id="@+id/traffic"
+            android:layout_width="match_parent"
+            android:layout_height="94dp"
+            android:background="@android:color/transparent"
+            android:contentDescription="功能圖示 2"
+            app:srcCompat="@drawable/_2025_07_20_3_17_36" />
+
+        <ImageButton
+            android:id="@+id/weather"
+            android:layout_width="match_parent"
+            android:layout_height="98dp"
+            android:background="@android:color/transparent"
+            android:contentDescription="功能圖示 3"
+            app:srcCompat="@drawable/_2025_07_20_3_17_41" />
+
+        <ImageButton
+            android:id="@+id/distance"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@android:color/transparent"
+            android:contentDescription="功能圖示 4"
+            app:srcCompat="@drawable/_2025_07_20_3_17_45" />
+
+    </LinearLayout>
+
+    <!-- Logo 圖片 -->
+    <ImageView
+        android:id="@+id/imageView4"
+        android:layout_width="265dp"
+        android:layout_height="232dp"
+        android:contentDescription="應用程式 Logo"
+        app:layout_constraintTop_toBottomOf="@+id/GuardianDrive"
+        app:layout_constraintBottom_toTopOf="@+id/btnscan"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:srcCompat="@android:drawable/ic_menu_view" />
+
+    <!-- App 標題 -->
+    <TextView
+        android:id="@+id/GuardianDrive"
+        android:layout_width="222dp"
+        android:layout_height="46dp"
+        android:layout_marginTop="16dp"
+        android:text="GuardianDrive"
+        android:textAllCaps="false"
+        android:textSize="34sp"
+        android:textStyle="bold"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <!-- 開始按鈕 -->
+    <Button
+        android:id="@+id/btnscan"
+        android:layout_width="172dp"
+        android:layout_height="78dp"
+        android:layout_marginBottom="28dp"
+        android:backgroundTint="#48444D"
+        android:text="開始瞳孔偵測"
+        android:textSize="20sp"
+        app:layout_constraintBottom_toTopOf="@+id/chkAlarm"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <!-- 功能選項 -->
+    <CheckBox
+        android:id="@+id/chkAlarm"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="4dp"
+        android:text="警報聲"
+        app:layout_constraintBottom_toTopOf="@+id/chkGPS"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <CheckBox
+        android:id="@+id/chkGPS"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="8dp"
+        android:text="安全距離監測功能"
+        app:layout_constraintBottom_toTopOf="@+id/chkWeather"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <CheckBox
+        android:id="@+id/chkWeather"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="4dp"
+        android:text="即時路況監測功能"
+        app:layout_constraintBottom_toTopOf="@+id/chkDistance"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <CheckBox
+        android:id="@+id/chkDistance"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="4dp"
+        android:text="即時天氣監測功能"
+        app:layout_constraintBottom_toTopOf="@+id/chkscan"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <CheckBox
+        android:id="@+id/chkscan"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="156dp"
+        android:text="疲勞駕駛監測功能"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

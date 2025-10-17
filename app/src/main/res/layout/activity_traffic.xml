@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:backgroundTint="#F3EDF5"
+    android:saveEnabled="false"
+    tools:context=".MainActivity">
+
+    <LinearLayout
+        android:id="@+id/linearLayout"
+        android:layout_width="85dp"
+        android:layout_height="0dp"
+        android:orientation="vertical"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent">
+
+        <ImageButton
+            android:id="@+id/imageButton21"
+            android:layout_width="match_parent"
+            android:layout_height="61dp"
+            android:contentDescription="功能按鈕2"
+            app:srcCompat="@android:drawable/arrow_down_float" />
+
+        <ImageButton
+            android:id="@+id/imageButton22"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@android:color/transparent"
+            android:contentDescription="功能按鈕6"
+            app:srcCompat="@drawable/_2025_07_20_3_17_30" />
+
+        <ImageButton
+            android:id="@+id/imageButton23"
+            android:layout_width="match_parent"
+            android:layout_height="94dp"
+            android:background="@android:color/transparent"
+            android:contentDescription="功能按鈕5"
+            app:srcCompat="@drawable/_2025_07_20_3_17_36" />
+
+        <ImageButton
+            android:id="@+id/imageButton24"
+            android:layout_width="match_parent"
+            android:layout_height="98dp"
+            android:background="@android:color/transparent"
+            android:contentDescription="功能按鈕3"
+            app:srcCompat="@drawable/_2025_07_20_3_17_41" />
+
+        <ImageButton
+            android:id="@+id/imageButton25"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@android:color/transparent"
+            android:contentDescription="功能按鈕4"
+            app:srcCompat="@drawable/_2025_07_20_3_17_45" />
+
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/GuardianDrive"
+        android:layout_width="222dp"
+        android:layout_height="46dp"
+        android:layout_marginTop="16dp"
+        android:text="GuardianDrive"
+        android:textAllCaps="false"
+        android:textSize="34sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.587"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <!-- 起始地輸入欄 -->
+    <EditText
+        android:id="@+id/edtStartLocation"
+        android:layout_width="0dp"
+        android:layout_height="56dp"
+        android:layout_marginTop="24dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="8dp"
+        android:ems="10"
+        android:hint="輸入起始地"
+        android:inputType="text"
+        app:layout_constraintTop_toBottomOf="@id/GuardianDrive"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toStartOf="@+id/btnchkStart" />
+
+    <!-- 起始地確認按鈕 -->
+    <Button
+        android:id="@+id/btnchkStart"
+        android:layout_width="wrap_content"
+        android:layout_height="56dp"
+        android:layout_marginEnd="16dp"
+        android:backgroundTint="#3F3F3F"
+        android:text="確認"
+        app:layout_constraintTop_toTopOf="@id/edtStartLocation"
+        app:layout_constraintBottom_toBottomOf="@id/edtStartLocation"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <!-- 目的地輸入欄 -->
+    <EditText
+        android:id="@+id/edtDestination"
+        android:layout_width="0dp"
+        android:layout_height="56dp"
+        android:layout_marginTop="16dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="8dp"
+        android:ems="10"
+        android:hint="輸入目的地"
+        android:inputType="text"
+        app:layout_constraintTop_toBottomOf="@id/edtStartLocation"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toStartOf="@+id/btnchkDestination" />
+
+    <!-- 目的地確認按鈕 -->
+    <Button
+        android:id="@+id/btnchkDestination"
+        android:layout_width="wrap_content"
+        android:layout_height="56dp"
+        android:layout_marginEnd="16dp"
+        android:backgroundTint="#3E3E3E"
+        android:text="確認"
+        app:layout_constraintTop_toTopOf="@id/edtDestination"
+        app:layout_constraintBottom_toBottomOf="@id/edtDestination"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <!-- 下面可再加其他元件 -->
+
+</androidx.constraintlayout.widget.ConstraintLayout>
