@@ -11,6 +11,7 @@ pluginManagement {
         gradlePluginPortal()
     }
 }
+
 dependencyResolutionManagement {
     repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
     repositories {
@@ -20,7 +21,8 @@ dependencyResolutionManagement {
 }
 
 rootProject.name = "GuardianDrive"
-include(":app")
 
-// YOLOv8 疲勞檢測 Module（已複製到專案內部）
-include(":yolov8-detector")
+// 一次列出所有要參與組建的模組（不要重複）
+include(":distance", ":myapplication")
+// 暫時不要 include 任何會卡 CMake 的模組（例如 :yolov8-detector）
+
