@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- 外部檔案路徑 - 用於儲存路線資料 -->
+    <external-files-path name="route_files" path="routes/" />
+
+    <!-- 快取路徑 - 用於暫存檔案 -->
+    <cache-path name="cache_files" path="." />
+
+    <!-- 內部檔案路徑 - 用於應用私有檔案 -->
+    <files-path name="internal_files" path="." />
+
+    <!-- 外部快取路徑 - 用於可清理的暫存檔案 -->
+    <external-cache-path name="external_cache" path="." />
+</paths>

@@ -24,3 +24,4 @@ include(":app")
 
 // YOLOv8 疲勞檢測 Module（已複製到專案內部）
 include(":yolov8-detector")
+include(":traffic-module")
