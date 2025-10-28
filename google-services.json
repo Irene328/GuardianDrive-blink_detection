@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "425815985778",
+    "project_id": "guardiandrive-cde6d",
+    "storage_bucket": "guardiandrive-cde6d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:425815985778:android:51a89d6f6c540d72c3fceb",
+        "android_client_info": {
+          "package_name": "com.example.guardiandrive"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "425815985778-8b65h16cu2q5mi5oi9hmov6lqt2hu4or.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.guardiandrive",
+            "certificate_hash": "eb704cad452a2409775be07ff552db41d52b190e"
+          }
+        },
+        {
+          "client_id": "425815985778-hect45e1dh0vu2847pd6cteqp7o8h2ui.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB-WoQbXS-Isv5sWNVf7VFin7gcAXOnDjw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "425815985778-hect45e1dh0vu2847pd6cteqp7o8h2ui.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
